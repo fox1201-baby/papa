@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>소고기 이야기</title>
+<style>
+  /* 기본 스타일 */
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f6f8;
+    color: #222;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container {
+    max-width: 700px;
+    width: 90%;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #2a3f7d;
+  }
+
+  p.message {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    white-space: pre-line; /* 줄바꿈 유지 */
+    color: #444;
+  }
+
+  .sound {
+    font-family: monospace;
+    font-size: 20px;
+    margin-bottom: 35px;
+    color: #a23e48;
+    user-select: text;
+  }
+
+  img.cow-gif {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+  }
+
+  /* 모바일-첫 스타일 */
+  @media (max-width: 600px) {
+    .container {
+      padding: 20px 15px;
+    }
+    h1 {
+      font-size: 24px;
+    }
+    p.message {
+      font-size: 16px;
+    }
+    .sound {
+      font-size: 18px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>제가 어제 소고기를 먹었는데요</h1>
+    <p class="message">
+알고보니까 그 소가 시속 100km로 달리는 소였던거에요  
+그래서 제가 그 소의 울음소리를 들려드릴게요
+    </p>
+    <div class="sound">
+음~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~메~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    </div>
+
+    <img src="meme-polish-cow.gif" alt="달리는 소 GIF" class="cow-gif" />
+  </div>
+</body>
+</html>
